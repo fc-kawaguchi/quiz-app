@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>一般常識クイズ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+
+    <div id="start-screen" class="screen">
+      <h1 class="app-title">一般常識クイズ</h1>
+      <p class="app-subtitle">全5問・4択形式</p>
+      <button id="start-btn" class="btn btn-primary">スタート</button>
+    </div>
+
+    <div id="quiz-screen" class="screen hidden">
+      <div class="progress-wrapper">
+        <div class="progress-track">
+          <div id="progress-bar" class="progress-bar"></div>
+        </div>
+        <p id="question-count" class="question-count"></p>
+      </div>
+      <h2 id="question-text" class="question-text"></h2>
+      <div id="choices" class="choices"></div>
+      <div id="feedback" class="feedback hidden"></div>
+      <button id="next-btn" class="btn btn-primary hidden"></button>
+    </div>
+
+    <div id="result-screen" class="screen hidden">
+      <h2 class="result-title">クイズ結果</h2>
+      <div class="score-card">
+        <p id="score-text" class="score-text"></p>
+      </div>
+      <p id="score-message" class="score-message"></p>
+      <button id="retry-btn" class="btn btn-primary">もう一度挑戦する</button>
+    </div>
+
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
